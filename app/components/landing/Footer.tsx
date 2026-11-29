@@ -49,7 +49,7 @@ export default function Footer() {
             </a>
             <a
               className="mb-3 block text-xs text-[#BFC3DE] hover:text-[#80D9BE]"
-              href="mailto:hello@unishift.lk"
+              href="mailto:team@unishift.lk"
             >
               Contact us
             </a>
@@ -58,13 +58,13 @@ export default function Footer() {
             <h4 className="mb-4 mt-1 text-[13px] font-bold">Follow along</h4>
             <a
               className="mb-3 block text-xs text-[#BFC3DE] hover:text-[#80D9BE]"
-              href="#social-instagram"
+              href="https://www.instagram.comhttps://web.facebook.com/profile.php?id=61596947900414/unishift.lk/"
             >
               Instagram
             </a>
             <a
               className="mb-3 block text-xs text-[#BFC3DE] hover:text-[#80D9BE]"
-              href="#social-facebook"
+              href="https://web.facebook.com/profile.php?id=61596947900414"
             >
               Facebook
             </a>
