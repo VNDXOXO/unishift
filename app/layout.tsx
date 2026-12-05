@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "UniShift | 🚀 Study First. Work Smart",
+  title: "UniShift ",
   description: "UniShift connects job seekers with part-time employment opportunities across Sri Lanka",
 };
 
