@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 type NavItem = {
   id: string;
@@ -66,18 +67,18 @@ export default function Navbar({ activeSection }: { activeSection: string }) {
 
         {/* Nav actions — desktop */}
         <div className="hidden items-center gap-3 md:flex">
-          <a
-            className="px-3 py-2.5 text-sm font-bold text-navy"
-            href="#get-started"
-          >
-            Log in
-          </a>
-          <a
+          <Link
+              href="/login"
+              className="px-3 py-2.5 text-sm font-bold text-navy transition-colors hover:text-mint-dark"
+            >
+              Log in
+            </Link>
+          <Link
+            href="/get-started"
             className="inline-flex items-center justify-center gap-2 rounded-xl border border-transparent bg-navy px-5 py-3.5 text-sm font-bold text-white shadow-[0_8px_18px_rgba(23,27,96,.16)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#252B80]"
-            href="#get-started"
           >
             Get Started <span>↗</span>
-          </a>
+          </Link>
         </div>
 
         {/* Hamburger — mobile */}
@@ -111,20 +112,20 @@ export default function Navbar({ activeSection }: { activeSection: string }) {
             </a>
           ))}
           <div className="flex items-center gap-3 pt-2">
-            <a
-              className="text-sm font-bold text-navy"
-              href="#get-started"
-              onClick={closeMenu}
-            >
-              Log in
-            </a>
-            <a
+           <Link
+                href="/login"
+                className="text-sm font-bold text-navy"
+                onClick={closeMenu}
+              >
+                Log in
+              </Link>
+            <Link
+              href="/get-started"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-navy px-5 py-3.5 text-sm font-bold text-white shadow-[0_8px_18px_rgba(23,27,96,.16)]"
-              href="#get-started"
               onClick={closeMenu}
             >
               Get Started ↗
-            </a>
+            </Link>
           </div>
         </div>
       )}
