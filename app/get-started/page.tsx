@@ -68,7 +68,7 @@ export default function GetStartedPage() {
 
             {/* Student */}
             <Link
-              href="/register/student"
+              href="/student/gigs"
               className="group rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#35AE91] hover:shadow-xl"
             >
               <div className="mb-7 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#E6F7F2] text-[#269F83]">
