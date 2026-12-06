@@ -35,8 +35,16 @@ export default function Navbar({ activeSection }: { activeSection: string }) {
           aria-label="UniShift home"
           onClick={closeMenu}
         >
-          <span>Uni</span>
-          <span className="text-mint-dark">Shift</span>
+          {/* <span>Uni</span>
+          <span className="text-mint-dark">Shift</span> */}
+
+          <img 
+          src="/logo.png"
+          width="100"
+          height="36"
+          alt="unishift navbar logo"
+           />
+
         </a>
 
         {/* Nav links — desktop */}

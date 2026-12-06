@@ -5,7 +5,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-9 pb-9 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="font-[Manrope] text-[23px] font-extrabold tracking-tight">
-              Uni<span className="text-[#72D2B7]">Shift</span>
+              {/* Uni<span className="text-[#72D2B7]">Shift</span> */}
+              <img 
+              src="/logo2.png" 
+              height="36"
+              width="100"
+              alt="unishift footer logo"
+              
+              />
             </div>
             <p className="mt-3 max-w-[270px] text-[13px] leading-[1.7] text-[#BFC3DE]">
               Helping university students discover part-time opportunities that
