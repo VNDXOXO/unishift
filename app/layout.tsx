@@ -12,10 +12,22 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+
 export const metadata: Metadata = {
-  title: "UniShift ",
-  description: "UniShift connects job seekers with part-time employment opportunities across Sri Lanka",
+  metadataBase: new URL("https://www.unishift.lk"),
+  title: "UniShift",
+  description:
+    "Find flexible part-time jobs in Sri Lanka that fit your university timetable. Discover nearby opportunities and balance work with your studies.",
+  openGraph: {
+    title: "UniShift",
+    description:
+      "Discover flexible part-time job opportunities that fit your university timetable.",
+    url: "https://www.unishift.lk",
+    siteName: "UniShift",
+    type: "website",
+  },
 };
+
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
